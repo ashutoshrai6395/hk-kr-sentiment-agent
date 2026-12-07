@@ -1,0 +1,43 @@
+{
+  "mode": "control",
+  "start": "2026-11-27T09:02:00+00:00",
+  "end": "2026-12-07T09:02:00+00:00",
+  "actors": {
+    "Telegram": "first-penguin/telegram-scraper",
+    "LIHKG": "claude_code_reviewer/lihkg-scraper-en",
+    "Naver": "hgservices/naver-stock-discussion-scraper"
+  },
+  "missing_coverage": [
+    "0700.HK forum",
+    "0700.HK telegram",
+    "0700.HK news",
+    "9988.HK forum",
+    "9988.HK telegram",
+    "9988.HK news",
+    "0005.HK forum",
+    "0005.HK telegram",
+    "0005.HK news",
+    "1810.HK forum",
+    "1810.HK telegram",
+    "1810.HK news",
+    "1211.HK forum",
+    "1211.HK telegram",
+    "1211.HK news",
+    "005930.KS forum",
+    "005930.KS telegram",
+    "005930.KS news",
+    "000660.KS forum",
+    "000660.KS telegram",
+    "000660.KS news",
+    "005380.KS forum",
+    "005380.KS telegram",
+    "005380.KS news",
+    "035420.KS forum",
+    "035420.KS telegram",
+    "035420.KS news",
+    "000270.KS forum",
+    "000270.KS telegram",
+    "000270.KS news"
+  ],
+  "source": "Yahoo Finance chart, 15m"
+}

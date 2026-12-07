@@ -1,0 +1,11 @@
+{
+  "mode": "live",
+  "cutoff": "2026-12-07T09:02:00Z",
+  "actors": {
+    "Telegram": "first-penguin/telegram-scraper",
+    "LIHKG": "claude_code_reviewer/lihkg-scraper-en",
+    "Naver": "hgservices/naver-stock-discussion-scraper"
+  },
+  "replay_command": "python replay_snapshot.py --out runs/replay",
+  "coverage_file": "sample/live_coverage.csv"
+}

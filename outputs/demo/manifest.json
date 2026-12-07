@@ -1,0 +1,12 @@
+{
+  "mode": "demo",
+  "start": "2026-11-27T09:02:00+00:00",
+  "end": "2026-12-07T09:02:00+00:00",
+  "actors": {
+    "Telegram": "first-penguin/telegram-scraper",
+    "LIHKG": "claude_code_reviewer/lihkg-scraper-en",
+    "Naver": "hgservices/naver-stock-discussion-scraper"
+  },
+  "missing_coverage": [],
+  "source": "Yahoo Finance chart, 15m"
+}
